@@ -163,193 +163,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x03"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x03"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x03_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -3218,112 +3031,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Seed3-Pedal-DevKit-Converted-eagle-import:SparkFun_GND"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#GND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at -2.54 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.778 1.5113)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "SUPPLY SYMBOL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SparkFun_GND_1_0"
-				(polyline
-					(pts
-						(xy -1.905 0) (xy 1.905 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 2.54 270)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Seed3-Pedal-DevKit-Converted-eagle-import:TOGGLE_ON-ON_PIP3"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4104,17 +3811,6 @@
 		)
 		(uuid "8263dc02-498d-4249-a8fe-d01f448aac91")
 	)
-	(text "Jacks"
-		(exclude_from_sim no)
-		(at 247.65 34.29 0)
-		(effects
-			(font
-				(size 3.81 3.2385)
-			)
-			(justify left bottom)
-		)
-		(uuid "8800bf58-756c-41e1-a103-855de8b96bd7")
-	)
 	(text "LFO"
 		(exclude_from_sim no)
 		(at 30.734 95.758 0)
@@ -4162,6 +3858,18 @@
 			(justify left bottom)
 		)
 		(uuid "de8827a0-0bc6-40bf-920d-4f2ac238b315")
+	)
+	(text "JST csatik csekk hogy nem inkább 2.54mm?\nTAP fsw-hez jó ez a bekötés?"
+		(exclude_from_sim no)
+		(at 259.334 29.718 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "e25c18b0-56cf-49f2-9070-12c1c8120e26")
 	)
 	(text "TAP/TEMPO FSW"
 		(exclude_from_sim no)
@@ -4424,16 +4132,6 @@
 		)
 		(uuid "2514a2bf-72b7-44a5-b044-13634f77638e")
 	)
-	(polyline
-		(pts
-			(xy 387.35 24.13) (xy 387.35 113.03)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "25b7dbd1-4919-4e46-a276-7e7139a58baa")
-	)
 	(wire
 		(pts
 			(xy 334.01 185.42) (xy 328.93 185.42)
@@ -4604,16 +4302,6 @@
 		)
 		(uuid "3ce8a81d-8f17-47fb-aac5-da7418317456")
 	)
-	(polyline
-		(pts
-			(xy 240.03 24.13) (xy 387.35 24.13)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "3f899cee-efec-4690-9360-26ec782fac61")
-	)
 	(wire
 		(pts
 			(xy 140.97 38.1) (xy 140.97 35.56)
@@ -4653,16 +4341,6 @@
 			(type default)
 		)
 		(uuid "4ae26d3a-033e-4135-a8db-87764b026305")
-	)
-	(wire
-		(pts
-			(xy 288.29 36.83) (xy 304.8 36.83)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "4b61db66-9938-4f90-b516-433e6e43ae27")
 	)
 	(wire
 		(pts
@@ -4776,26 +4454,6 @@
 	)
 	(wire
 		(pts
-			(xy 344.17 64.77) (xy 351.79 64.77)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "5ebd6899-f0f6-4b9b-81d8-6c86918edd80")
-	)
-	(wire
-		(pts
-			(xy 293.37 41.91) (xy 293.37 44.45)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "5efc5aea-945c-4031-b774-14b34b57818f")
-	)
-	(wire
-		(pts
 			(xy 316.23 267.97) (xy 316.23 269.24)
 		)
 		(stroke
@@ -4846,16 +4504,6 @@
 	)
 	(wire
 		(pts
-			(xy 288.29 41.91) (xy 293.37 41.91)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "6c9c8857-1cf2-46c6-91ff-95f0a85deb16")
-	)
-	(wire
-		(pts
 			(xy 140.97 55.88) (xy 158.75 55.88)
 		)
 		(stroke
@@ -4874,16 +4522,6 @@
 		)
 		(uuid "6f5f4eb9-802d-4bd0-b4ae-a1d5966ff22c")
 	)
-	(wire
-		(pts
-			(xy 344.17 36.83) (xy 351.79 36.83)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "709fc479-7111-4c42-b6a4-1eeb5033c5e4")
-	)
 	(polyline
 		(pts
 			(xy 127 181.61) (xy 226.06 181.61)
@@ -4893,16 +4531,6 @@
 			(type solid)
 		)
 		(uuid "762d68c4-9b1f-4390-a6ea-2ee9d446da22")
-	)
-	(wire
-		(pts
-			(xy 317.5 36.83) (xy 317.5 39.37)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "763652a6-79be-4a2b-99be-5b4b9c0bbbe1")
 	)
 	(wire
 		(pts
@@ -4933,16 +4561,6 @@
 			(type default)
 		)
 		(uuid "7e37b691-9aae-4e5b-949f-bd543b04cd6b")
-	)
-	(wire
-		(pts
-			(xy 351.79 39.37) (xy 346.71 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7eb9175d-8014-46f1-a420-92098e0292bf")
 	)
 	(wire
 		(pts
@@ -5043,16 +4661,6 @@
 			(type solid)
 		)
 		(uuid "8fce307c-8e43-4667-9cb5-7eda87032e72")
-	)
-	(polyline
-		(pts
-			(xy 387.35 113.03) (xy 240.03 113.03)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "91bd35ab-038e-47db-9f7c-3b44573bad8d")
 	)
 	(wire
 		(pts
@@ -5156,16 +4764,6 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 67.31) (xy 346.71 69.85)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "a6a59a33-a68c-40e8-859d-c156736697bb")
-	)
-	(wire
-		(pts
 			(xy 170.18 142.24) (xy 179.07 142.24)
 		)
 		(stroke
@@ -5203,16 +4801,6 @@
 			(type default)
 		)
 		(uuid "ab2fc884-6688-4815-aa3d-8abb25ec0208")
-	)
-	(wire
-		(pts
-			(xy 351.79 67.31) (xy 346.71 67.31)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "ab68b51f-f900-4d67-b25a-a978ec01020b")
 	)
 	(wire
 		(pts
@@ -5293,16 +4881,6 @@
 			(type default)
 		)
 		(uuid "b89a0c20-dc73-4aaa-9838-20a5f5af11f4")
-	)
-	(wire
-		(pts
-			(xy 314.96 36.83) (xy 317.5 36.83)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "b981c216-9bcc-4c69-858d-ab06943af789")
 	)
 	(wire
 		(pts
@@ -5396,16 +4974,6 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 39.37) (xy 346.71 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cdf5370f-156a-4bda-94dd-77233a145da2")
-	)
-	(wire
-		(pts
 			(xy 162.56 165.1) (xy 160.02 165.1)
 		)
 		(stroke
@@ -5423,16 +4991,6 @@
 			(type default)
 		)
 		(uuid "d2cf6046-0d18-409d-a79c-fb5883253ae5")
-	)
-	(polyline
-		(pts
-			(xy 240.03 113.03) (xy 240.03 24.13)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "d3551b2e-dcac-4723-8e6f-52ef0c9af2d6")
 	)
 	(wire
 		(pts
@@ -5473,16 +5031,6 @@
 			(type default)
 		)
 		(uuid "dff304ec-dd47-4e98-a543-677007aa7227")
-	)
-	(wire
-		(pts
-			(xy 288.29 39.37) (xy 290.83 39.37)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "e09c9b36-479d-4c30-bfba-6303cb8cbbce")
 	)
 	(wire
 		(pts
@@ -5533,16 +5081,6 @@
 			(type solid)
 		)
 		(uuid "ec61e9af-e9ef-4d3c-8305-48a64d612f20")
-	)
-	(wire
-		(pts
-			(xy 346.71 41.91) (xy 346.71 44.45)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "f0ba99ce-3d39-43ae-87c1-e28401a88aff")
 	)
 	(wire
 		(pts
@@ -6120,30 +5658,6 @@
 			)
 		)
 	)
-	(global_label "AUDIO_OUT_LEFT"
-		(shape bidirectional)
-		(at 344.17 36.83 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify right)
-		)
-		(uuid "74cc4634-3f7e-43dc-8f90-bb188c15612b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 325.0425 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "POT_1"
 		(shape bidirectional)
 		(at 295.91 217.17 180)
@@ -6384,30 +5898,6 @@
 			)
 		)
 	)
-	(global_label "AUDIO_IN_LEFT"
-		(shape bidirectional)
-		(at 290.83 39.37 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left)
-		)
-		(uuid "b0933d02-68a1-4440-a51d-fc042f11e597")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 308.298 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "POT_4"
 		(shape input)
 		(at 148.59 45.72 90)
@@ -6565,30 +6055,6 @@
 		(uuid "d4bbf026-6c04-4cfb-8b58-5db840fe2408")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 281.4948 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "AUDIO_OUT_RIGHT"
-		(shape bidirectional)
-		(at 344.17 64.77 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify right)
-		)
-		(uuid "e360a71a-d8a9-47ea-866c-292f8d6238c9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 323.8571 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7036,84 +6502,6 @@
 			(project "hypnos"
 				(path "/19edde5c-efb5-4a72-a9f3-fb5a3c99bba0/0fd2c796-fc28-4dbb-a19a-be32e6f577a0"
 					(reference "FD2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Seed3-Pedal-DevKit-Converted-eagle-import:SparkFun_GND")
-		(at 317.5 41.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "15877e7e-3ba7-4412-b126-af09e42eee1d")
-		(property "Reference" "#GND047"
-			(at 317.5 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 314.96 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 317.5 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 317.5 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bac0e934-d240-4a12-805e-a73c6828deba")
-		)
-		(instances
-			(project "hypnos"
-				(path "/19edde5c-efb5-4a72-a9f3-fb5a3c99bba0/0fd2c796-fc28-4dbb-a19a-be32e6f577a0"
-					(reference "#GND047")
 					(unit 1)
 				)
 			)
@@ -7831,84 +7219,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Seed3-Pedal-DevKit-Converted-eagle-import:SparkFun_GND")
-		(at 293.37 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5f5ff287-1eb8-4f61-86fe-f20c3cd9889c")
-		(property "Reference" "#GND019"
-			(at 293.37 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 290.83 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 293.37 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 293.37 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 293.37 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "885388b1-9334-44df-800e-97660d4970c5")
-		)
-		(instances
-			(project "hypnos"
-				(path "/19edde5c-efb5-4a72-a9f3-fb5a3c99bba0/0fd2c796-fc28-4dbb-a19a-be32e6f577a0"
-					(reference "#GND019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Seed3-Pedal-DevKit-Converted-eagle-import:TOGGLE_ON-ON_PIP3")
 		(at 41.91 78.74 270)
 		(unit 1)
@@ -7987,85 +7297,6 @@
 			(project "hypnos"
 				(path "/19edde5c-efb5-4a72-a9f3-fb5a3c99bba0/0fd2c796-fc28-4dbb-a19a-be32e6f577a0"
 					(reference "SW3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Seed3-Pedal-DevKit-Converted-eagle-import:SparkFun_GND")
-		(at 346.71 46.99 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6782b45c-0552-425a-9773-025801935335")
-		(property "Reference" "#GND04"
-			(at 346.71 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 349.25 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 346.71 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 346.71 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 346.71 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "79a4994a-677e-4ca4-a983-72512f983944")
-		)
-		(instances
-			(project "hypnos"
-				(path "/19edde5c-efb5-4a72-a9f3-fb5a3c99bba0/0fd2c796-fc28-4dbb-a19a-be32e6f577a0"
-					(reference "#GND04")
 					(unit 1)
 				)
 			)
@@ -8156,90 +7387,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 283.21 39.37 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6d01f802-74f0-417d-9478-35a4bc2e2524")
-		(property "Reference" "J4"
-			(at 283.21 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03"
-			(at 283.21 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical"
-			(at 283.21 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 283.21 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 283.21 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "652ae415-2120-4972-be97-7b87071dc9b7")
-		)
-		(pin "1"
-			(uuid "e7019781-7941-4e31-9c6e-fea4ee99213d")
-		)
-		(pin "2"
-			(uuid "ba3a487d-c59a-4542-b24d-e8d4d5531aea")
-		)
-		(instances
-			(project "hypnos"
-				(path "/19edde5c-efb5-4a72-a9f3-fb5a3c99bba0/0fd2c796-fc28-4dbb-a19a-be32e6f577a0"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Seed3-Pedal-DevKit-Converted-eagle-import:POT_9MM_SNAP-IN__SILK_PIP")
 		(at 121.92 45.72 0)
 		(unit 1)
@@ -8318,88 +7465,6 @@
 			(project "hypnos"
 				(path "/19edde5c-efb5-4a72-a9f3-fb5a3c99bba0/0fd2c796-fc28-4dbb-a19a-be32e6f577a0"
 					(reference "VR3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 356.87 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "70c6bb94-797e-416d-8bd2-61ca75c20549")
-		(property "Reference" "J3"
-			(at 359.41 36.8299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02"
-			(at 359.41 39.3699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
-			(at 356.87 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 356.87 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 356.87 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3d42b398-a0a3-454c-8154-bf829a85e2c3")
-		)
-		(pin "1"
-			(uuid "a679f98f-b6fc-4039-a3f8-574db388bdfc")
-		)
-		(instances
-			(project "hypnos"
-				(path "/19edde5c-efb5-4a72-a9f3-fb5a3c99bba0/0fd2c796-fc28-4dbb-a19a-be32e6f577a0"
-					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -8738,88 +7803,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 356.87 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a37a6249-5885-4e02-ac42-7901d174bb76")
-		(property "Reference" "J1"
-			(at 359.41 64.7699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02"
-			(at 359.41 67.3099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
-			(at 356.87 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 356.87 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 356.87 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "dc8ddbb1-0afb-4776-bc9e-a2c67160187a")
-		)
-		(pin "1"
-			(uuid "d4b8c513-4acb-4b7f-81ad-1a78713f2395")
-		)
-		(instances
-			(project "hypnos"
-				(path "/19edde5c-efb5-4a72-a9f3-fb5a3c99bba0/0fd2c796-fc28-4dbb-a19a-be32e6f577a0"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 316.23 267.97 0)
 		(unit 1)
@@ -9054,87 +8037,6 @@
 			(project "hypnos"
 				(path "/19edde5c-efb5-4a72-a9f3-fb5a3c99bba0/0fd2c796-fc28-4dbb-a19a-be32e6f577a0"
 					(reference "VR6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Seed3-Pedal-DevKit-Converted-eagle-import:Electrosmith-Passives_R-US_R0603")
-		(at 309.88 36.83 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c2bfa11b-a83b-4394-9fb8-7346ee4a81c8")
-		(property "Reference" "R64"
-			(at 313.69 38.3286 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "10K"
-			(at 313.69 33.528 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 309.88 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 309.88 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 309.88 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8bb89ccf-18f3-4d52-b4aa-a1942c479c5c")
-		)
-		(pin "2"
-			(uuid "626bf892-db15-45a8-b706-e6033dcf6043")
-		)
-		(instances
-			(project "hypnos"
-				(path "/19edde5c-efb5-4a72-a9f3-fb5a3c99bba0/0fd2c796-fc28-4dbb-a19a-be32e6f577a0"
-					(reference "R64")
 					(unit 1)
 				)
 			)
@@ -9971,85 +8873,6 @@
 			(project "hypnos"
 				(path "/19edde5c-efb5-4a72-a9f3-fb5a3c99bba0/0fd2c796-fc28-4dbb-a19a-be32e6f577a0"
 					(reference "VR1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Seed3-Pedal-DevKit-Converted-eagle-import:SparkFun_GND")
-		(at 346.71 72.39 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f7785597-cf96-4c5a-9bf2-22b3a4f98b44")
-		(property "Reference" "#GND08"
-			(at 346.71 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 349.25 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 346.71 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 346.71 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 346.71 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c24f9e93-a565-4450-b04f-358538e88bdd")
-		)
-		(instances
-			(project "hypnos"
-				(path "/19edde5c-efb5-4a72-a9f3-fb5a3c99bba0/0fd2c796-fc28-4dbb-a19a-be32e6f577a0"
-					(reference "#GND08")
 					(unit 1)
 				)
 			)
