@@ -1,12 +1,18 @@
 {
   "board": {
-    "active_layer": 5,
+    "active_layer": 0,
     "active_layer_preset": "top bot",
     "auto_track_width": true,
-    "hidden_netclasses": [],
-    "hidden_nets": [],
+    "hidden_netclasses": [
+      "Power"
+    ],
+    "hidden_nets": [
+      "GND",
+      "+3V3_A",
+      "+3V3"
+    ],
     "high_contrast_mode": 0,
-    "net_color_mode": 1,
+    "net_color_mode": 2,
     "opacity": {
       "images": 0.6,
       "pads": 1.0,
@@ -21,7 +27,7 @@
       "footprints": true,
       "graphics": true,
       "keepouts": true,
-      "lockedItems": true,
+      "lockedItems": false,
       "otherItems": true,
       "pads": true,
       "text": true,
@@ -100,7 +106,7 @@
       91,
       111,
       91,
-      91
+      398
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
