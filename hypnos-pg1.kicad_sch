@@ -3993,12 +3993,20 @@
 		(uuid "50cbd8fc-b6de-46d0-8eaa-3f561e5685af")
 	)
 	(no_connect
+		(at 358.14 207.01)
+		(uuid "56695f96-b738-46f3-a786-718a501e9c15")
+	)
+	(no_connect
 		(at 358.14 250.19)
 		(uuid "5ade8abd-412c-4a38-8491-b1a30d94e672")
 	)
 	(no_connect
 		(at 358.14 247.65)
 		(uuid "713d380a-445b-4a64-9bf6-077c77a5f2dd")
+	)
+	(no_connect
+		(at 358.14 204.47)
+		(uuid "a32914c1-0778-45e5-b87a-d2da67e9b95d")
 	)
 	(no_connect
 		(at 358.14 242.57)
@@ -5181,26 +5189,6 @@
 			(type default)
 		)
 		(uuid "fd550ebb-5b80-4b9b-bd48-912cb6a2646f")
-	)
-	(label "USB_OTG_HS_N"
-		(at 358.14 204.47 0)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left bottom)
-		)
-		(uuid "6ed882b3-5660-4153-a938-d66523fa32e4")
-	)
-	(label "USB_OTG_HS_P"
-		(at 358.14 207.01 0)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify left bottom)
-		)
-		(uuid "c0f95d9c-a4e5-4974-9988-6b5dc11c6d1c")
 	)
 	(global_label "GPIO_FSW_1"
 		(shape bidirectional)
