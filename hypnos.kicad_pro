@@ -287,7 +287,8 @@
           15,
           25,
           29,
-          31
+          31,
+          45
         ],
         "name": "top bot",
         "renderLayers": [
@@ -607,7 +608,7 @@
       {
         "clearance": 0.2,
         "name": "Power",
-        "pcb_color": "rgb(0, 255, 0)",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.4,
@@ -638,8 +639,10 @@
       "version": 5
     },
     "net_colors": {
-      "+9V": "rgb(255, 255, 0)",
-      "GND": "rgb(194, 194, 0)"
+      "+3V3": "rgb(255, 255, 0)",
+      "+3V3_A": "rgb(255, 0, 0)",
+      "+9V": "rgb(0, 255, 0)",
+      "+9V_A": "rgb(0, 0, 255)"
     },
     "netclass_assignments": {},
     "netclass_patterns": [

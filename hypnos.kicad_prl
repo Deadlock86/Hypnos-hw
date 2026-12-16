@@ -5,13 +5,11 @@
     "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [
-      "+9V_A",
       "GND",
-      "+3V3_A",
-      "+3V3"
+      "+3V3_A"
     ],
     "high_contrast_mode": 0,
-    "net_color_mode": 2,
+    "net_color_mode": 0,
     "opacity": {
       "images": 0.6,
       "pads": 1.0,
@@ -26,7 +24,7 @@
       "footprints": true,
       "graphics": true,
       "keepouts": true,
-      "lockedItems": true,
+      "lockedItems": false,
       "otherItems": true,
       "pads": true,
       "text": true,
@@ -81,6 +79,8 @@
       false,
       false,
       false,
+      false,
+      false,
       false
     ],
     "col_order": [
@@ -93,19 +93,23 @@
       6,
       7,
       8,
-      9
+      9,
+      10,
+      11
     ],
     "col_widths": [
       162,
       147,
       91,
-      73,
+      67,
       91,
-      105,
       91,
-      111,
       91,
-      398
+      71,
+      91,
+      91,
+      91,
+      91
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
