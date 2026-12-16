@@ -1,12 +1,11 @@
 {
   "board": {
-    "active_layer": 25,
+    "active_layer": 0,
     "active_layer_preset": "top bot",
     "auto_track_width": true,
-    "hidden_netclasses": [
-      "Power"
-    ],
+    "hidden_netclasses": [],
     "hidden_nets": [
+      "+9V_A",
       "GND",
       "+3V3_A",
       "+3V3"

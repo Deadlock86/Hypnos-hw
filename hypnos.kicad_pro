@@ -607,7 +607,7 @@
       {
         "clearance": 0.2,
         "name": "Power",
-        "pcb_color": "rgb(0, 194, 194)",
+        "pcb_color": "rgb(0, 255, 0)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.4,
