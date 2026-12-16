@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 0,
+    "active_layer": 25,
     "active_layer_preset": "top bot",
     "auto_track_width": true,
     "hidden_netclasses": [
@@ -27,7 +27,7 @@
       "footprints": true,
       "graphics": true,
       "keepouts": true,
-      "lockedItems": false,
+      "lockedItems": true,
       "otherItems": true,
       "pads": true,
       "text": true,
@@ -58,7 +58,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "00000000_00000000_00000000_a200aaa7",
+    "visible_layers": "00000000_00000000_00002000_a200aaa7",
     "zone_display_mode": 0
   },
   "git": {
