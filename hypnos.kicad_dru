@@ -36,8 +36,8 @@
 	(constraint hole_to_hole (min 0.45mm))
 )
 (rule "JLCPCB: Via/Pad to Via/Pad Clearance (Different Nets)"
+	(constraint clearance (min 0.2mm))
 	(condition "(A.Type == 'Pad' || A.Type == 'Via') && (B.Type == 'Pad' || B.Type == 'Via') && A.Net != B.Net")
-	(constraint clearance (min 0.127mm))
 )
 (rule "JLCPCB: Via/Pad Hole to Via/Pad Hole Clearance (Same Net)"
 	(condition "(A.Type == 'Pad' || A.Type == 'Via') && (B.Type == 'Pad' || B.Type == 'Via') && A.Net == B.Net")
@@ -48,8 +48,8 @@
 	(constraint hole_to_hole (min 0.45mm))
 )
 (rule "JLCPCB: Pad to Pad Clearance (Pad without Hole, Different Nets)"
+	(constraint clearance (min 0.2mm))
 	(condition "A.Type == 'Pad' && (A.Pad_Type != 'Through-hole' && A.Pad_Type != 'NPTH, mechanical') && B.Type == 'Pad' && (B.Pad_Type != 'Through-hole' && B.Pad_Type != 'NPTH, mechanical') && A.Net != B.Net")
-	(constraint clearance (min 0.15mm))
 )
 (rule "JLCPCB: Via to Trace"
 	(condition "A.Type == 'Via' && B.Type == 'Track'")
@@ -80,8 +80,8 @@
 	(constraint track_width (min 0.1mm))
 )
 (rule "JLCPCB: Trace Spacing"
+	(constraint clearance (min 0.2mm))
 	(condition "A.Type == 'Track' && B.Type == 'Track'")
-	(constraint clearance (min 0.1mm))
 )
 (rule "JLCPCB: 50R Single-Ended"
 	(condition "A.NetClass == '50R'")
@@ -121,9 +121,9 @@
 	(constraint silk_clearance (min 0.15mm))
 )
 (rule "JLCPCB: Trace to Board Edge"
+	(constraint edge_clearance (min 0.5mm))
 	(condition "A.Type == 'Track'")
-	(constraint edge_clearance (min 0.2mm))
 )
 (rule "Courtyard clearance 1"
-	(constraint courtyard_clearance (min 0.1mm))
+	(constraint courtyard_clearance (min 0.2mm))
 )
