@@ -1,11 +1,11 @@
 {
   "board": {
     "active_layer": 7,
-    "active_layer_preset": "All Layers",
+    "active_layer_preset": "bot silk",
     "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [],
-    "high_contrast_mode": 0,
+    "high_contrast_mode": 2,
     "net_color_mode": 0,
     "opacity": {
       "images": 0.6,
@@ -51,7 +51,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
+    "visible_layers": "00000000_00000000_00000000_00008280",
     "zone_display_mode": 0
   },
   "git": {
