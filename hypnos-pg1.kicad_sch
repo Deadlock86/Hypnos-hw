@@ -6266,7 +6266,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "001233dc-8f58-45e0-a8de-2c4f5df96b92")
 		(property "Reference" "SW1"
 			(at 76.2 104.14 90)
@@ -6725,7 +6725,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "16ef7f5c-7235-41da-8b07-e8a6f66e021e")
 		(property "Reference" "J7"
@@ -6919,7 +6919,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "0603WAF2001T5E"
+		(property "LCSC Part Number" "C22975"
 			(at 165.1 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7517,7 +7517,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "4eb3145f-6d46-4112-aac2-46c77e528147")
 		(property "Reference" "LED1"
 			(at 187.0075 158.75 0)
@@ -7629,7 +7629,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "5092a3f1-68d1-4587-b827-aa1694fe58aa")
 		(property "Reference" "VR4"
 			(at 138.43 48.26 90)
@@ -7746,7 +7746,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "64d87f2b-9350-466d-8f40-2805b6ae8b3d")
 		(property "Reference" "SW3"
 			(at 39.37 83.82 90)
@@ -7863,7 +7863,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "690bc152-32d7-4433-b880-971e25a22f22")
 		(property "Reference" "SW2"
 			(at 38.1 104.14 90)
@@ -7980,7 +7980,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "6ff8a928-6ab2-4f0c-8c19-ffa35ef0a06a")
 		(property "Reference" "VR3"
 			(at 119.38 48.26 90)
@@ -8097,7 +8097,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "7d29a0f1-fb1b-4afc-8a9f-3f917d2da781")
 		(property "Reference" "VR5"
 			(at 156.21 48.26 90)
@@ -8292,7 +8292,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "88dbe3eb-19a6-4c9a-aee6-89ec4e0af2d9")
 		(property "Reference" "VR2"
 			(at 99.06 48.26 90)
@@ -8410,7 +8410,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "a163091f-4a44-496b-b649-46505a9a4c07")
 		(property "Reference" "LED2"
 			(at 184.15 123.19 0)
@@ -8797,7 +8797,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "beb9479f-248d-4d9e-952e-d6d4a13e1894")
 		(property "Reference" "VR6"
 			(at 175.26 48.26 90)
@@ -8992,7 +8992,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "cbd3bcf2-42c2-4d2b-b2fb-440da666a6f6")
 		(property "Reference" "A1"
@@ -9378,7 +9378,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "0603WAF2001T5E"
+		(property "LCSC Part Number" "C22975"
 			(at 165.1 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -9570,7 +9570,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "0603WAF2001T5E"
+		(property "LCSC Part Number" "C22975"
 			(at 165.1 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9605,7 +9605,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "e30a448d-c167-435d-8106-5778ee279a49")
 		(property "Reference" "J5"
@@ -9798,7 +9798,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e775416d-6aec-43a8-a6a7-ad2a3ff7e7e6")
 		(property "Reference" "VR1"
 			(at 76.2 48.26 90)

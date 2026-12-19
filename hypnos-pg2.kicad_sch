@@ -6786,7 +6786,7 @@
 				)
 			)
 		)
-		(property "Comment" "100UF PANASONIC D8"
+		(property "Comment" "100PF C0603"
 			(at 294.64 16.51 90)
 			(hide yes)
 			(show_name no)
@@ -6797,7 +6797,7 @@
 				)
 			)
 		)
-		(property "JLC-footprint" "SMD,D6.3xL7.7mm"
+		(property "JLC-footprint" "0603"
 			(at 294.64 16.51 90)
 			(hide yes)
 			(show_name no)
@@ -6808,7 +6808,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C72478"
+		(property "LCSC Part Number" "C444882"
 			(at 294.64 16.51 90)
 			(hide yes)
 			(show_name no)
@@ -8475,7 +8475,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "2ad6f179-eb97-4676-aa09-750e4e0cb470")
 		(property "Reference" "J1"
@@ -8953,7 +8953,7 @@
 				)
 			)
 		)
-		(property "Comment" ""
+		(property "Comment" " OPA197IDBVR "
 			(at 116.84 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8964,7 +8964,7 @@
 				)
 			)
 		)
-		(property "JLC-footprint" ""
+		(property "JLC-footprint" "SOT-23-5"
 			(at 116.84 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8975,7 +8975,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "TBC"
+		(property "LCSC Part Number" "C221351"
 			(at 116.84 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10579,7 +10579,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C6119849"
+		(property "LCSC Part Number" "C76617"
 			(at 82.55 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -13753,7 +13753,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "9896dce1-60f5-44ad-90d6-51e79a6fdcb7")
 		(property "Reference" "J3"
@@ -14150,7 +14150,7 @@
 				)
 			)
 		)
-		(property "Comment" "100UF PANASONIC D8"
+		(property "Comment" "100PF C0603"
 			(at 295.91 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -14161,7 +14161,7 @@
 				)
 			)
 		)
-		(property "JLC-footprint" "SMD,D6.3xL7.7mm"
+		(property "JLC-footprint" "0603"
 			(at 295.91 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -14172,7 +14172,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C72478"
+		(property "LCSC Part Number" "C444882"
 			(at 295.91 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -14797,7 +14797,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "af0e9b1c-eae0-4cc2-96fe-830d8bfe690a")
 		(property "Reference" "J4"
@@ -15028,7 +15028,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "b47856dd-4e95-499a-8b14-e8a6dcef1704")
 		(property "Reference" "J6"
@@ -16762,7 +16762,7 @@
 				)
 			)
 		)
-		(property "Comment" "100UF PANASONIC D8"
+		(property "Comment" "100PF C0603"
 			(at 62.23 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -16773,7 +16773,7 @@
 				)
 			)
 		)
-		(property "JLC-footprint" "SMD,D6.3xL7.7mm"
+		(property "JLC-footprint" "0603"
 			(at 62.23 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -16784,7 +16784,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" "C72478"
+		(property "LCSC Part Number" "C444882"
 			(at 62.23 69.85 0)
 			(hide yes)
 			(show_name no)
