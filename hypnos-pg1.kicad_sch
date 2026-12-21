@@ -4136,6 +4136,10 @@
 		(uuid "5ade8abd-412c-4a38-8491-b1a30d94e672")
 	)
 	(no_connect
+		(at 295.91 232.41)
+		(uuid "6ae91f01-1e80-4ce3-9d7a-0489bdb3933e")
+	)
+	(no_connect
 		(at 358.14 247.65)
 		(uuid "713d380a-445b-4a64-9bf6-077c77a5f2dd")
 	)
@@ -4154,6 +4158,10 @@
 	(no_connect
 		(at 358.14 200.66)
 		(uuid "b3af13bb-5c6d-4c1d-b886-5376db9b0e51")
+	)
+	(no_connect
+		(at 297.18 219.71)
+		(uuid "dcaddc36-91b7-43d5-8380-eeb3727fec1e")
 	)
 	(no_connect
 		(at 295.91 252.73)
@@ -5886,30 +5894,6 @@
 		(uuid "76dba526-3ea2-4243-8a60-c7f36c98114d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 281.7367 204.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "ADC_EXPRESSION"
-		(shape bidirectional)
-		(at 295.91 232.41 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.2446 1.2446)
-			)
-			(justify right)
-		)
-		(uuid "7736b944-a755-4501-91d3-936f84270b57")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 275.8937 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

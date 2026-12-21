@@ -703,7 +703,8 @@
       "version": 5
     },
     "net_colors": {
-      "GND": "rgb(255, 255, 0)"
+      "+9V_A": "rgb(255, 0, 255)",
+      "/Audio IO, Power/AREF_AUDIO_IN_BIAS": "rgb(0, 255, 255)"
     },
     "netclass_assignments": {},
     "netclass_patterns": [
